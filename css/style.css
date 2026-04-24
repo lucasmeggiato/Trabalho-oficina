@@ -38,7 +38,7 @@ header {
 }
 
 .logo-img {
-    height: 70px; /* Ajuste este valor para aumentar ou diminuir o logótipo */
+    height: 70px;
     width: auto;
     object-fit: contain;
 }
@@ -46,7 +46,7 @@ header {
 .logo-area {
     display: flex;
     align-items: center;
-    gap: 15px; /* Espaçamento entre a imagem e o texto */
+    gap: 15px;
 }
 
 .logo-icon {
@@ -269,7 +269,6 @@ main {
     font-style: italic;
 }
 
-/* Itens dentro do carrinho */
 .cart-item {
     display: flex;
     align-items: center;
@@ -342,7 +341,6 @@ main {
     color: var(--pomodoro);
 }
 
-/* Footer do Carrinho */
 .cart-footer {
     padding: 1.5rem;
     border-top: 1px solid var(--borda);
@@ -395,9 +393,6 @@ main {
     display: block;
 }
 
-/* --- Estilos para as Novas Páginas Estáticas --- */
-
-/* Telas de Autenticação (Login e Cadastro) */
 .auth-page {
     display: flex;
     justify-content: center;
@@ -442,7 +437,6 @@ main {
     box-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
 }
 
-/* Tela de Produto Único */
 .single-product {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -469,7 +463,6 @@ main {
     justify-content: center;
 }
 
-/* Responsividade Básica (Requisito Avançado) */
 @media (max-width: 768px) {
     .single-product {
         grid-template-columns: 1fr;
