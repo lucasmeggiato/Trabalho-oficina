@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Pedido | Vila Valinhense</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <img src="../imagens/logo.png" alt="Logo Vila Valinhense" class="logo-img"> 
+            <div class="brand-text">
+                <span class="brand-name">Vila Valinhense</span>
+            </div>
+        </div>
+        <nav>
+            <a href="../index.html" class="cart-btn" style="text-decoration: none;">Início</a>
+            <a href="catalogo.html" class="cart-btn" style="text-decoration: none;">Cardápio</a>
+            <a href="login.html" class="cart-btn" style="text-decoration: none;">Sair</a>
+        </nav>
+    </header>
+
+    <main style="max-width: 800px; margin: 3rem auto; padding: 2rem; background: var(--white); border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+        <h1 class="page-title" style="text-align: left; border-bottom: 2px solid var(--borda); padding-bottom: 1rem; margin-bottom: 2rem;">Seu Pedido</h1>
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--borda); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="../imagens/spaghetti.png" alt="Spaghetti" style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px;">
+                <div>
+                    <h3 style="color: var(--carbonara); margin-bottom: 0.5rem;">Spaghetti alla Carbonara</h3>
+                    <p style="color: #666;">Quantidade: 1</p>
+                </div>
+            </div>
+            <div style="font-size: 1.2rem; font-weight: bold; color: var(--carbonara);">R$ 58,90</div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--borda); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="../imagens/tiramisù.png" alt="Tiramisù" style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px;">
+                <div>
+                    <h3 style="color: var(--carbonara); margin-bottom: 0.5rem;">Tiramisù Classico</h3>
+                    <p style="color: #666;">Quantidade: 1</p>
+                </div>
+            </div>
+            <div style="font-size: 1.2rem; font-weight: bold; color: var(--carbonara);">R$ 32,00</div>
+        </div>
+
+        <div style="text-align: right; margin-top: 2rem; border-top: 2px solid var(--borda); padding-top: 2rem;">
+            <p style="font-size: 1.2rem; color: #666; margin-bottom: 0.5rem;">Subtotal: R$ 90,90</p>
+            <p style="font-size: 1.2rem; color: #666; margin-bottom: 1rem;">Taxa de Entrega: R$ 10,00</p>
+            <h2 style="font-size: 2rem; color: var(--pomodoro); margin-bottom: 2rem;">Total: R$ 100,90</h2>
+            
+            <div style="display: flex; justify-content: flex-end; gap: 1rem; flex-wrap: wrap;">
+                <a href="carrinho-vazio.html" class="checkout-btn" style="text-decoration: none; background-color: transparent; color: #666; border: 1px solid #ccc;">Esvaziar Carrinho</a>
+                
+                <a href="catalogo.html" class="checkout-btn" style="text-decoration: none; background-color: var(--carbonara);">Continuar Comprando</a>
+                
+                <a href="../index.html" class="checkout-btn" style="text-decoration: none;">Finalizar Compra</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
